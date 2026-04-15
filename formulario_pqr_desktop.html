@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#360086",
+                        "error-dim": "#a70138",
+                        "on-secondary-container": "#5f2d92",
+                        "surface-container": "#f3e2ff",
+                        "primary-fixed": "#ae8dff",
+                        "surface-bright": "#fdf3ff",
+                        "tertiary": "#9d365c",
+                        "on-tertiary-container": "#640431",
+                        "surface-container-highest": "#ebd4ff",
+                        "surface-container-high": "#efdbff",
+                        "on-primary-fixed": "#000000",
+                        "error-container": "#f74b6d",
+                        "tertiary-fixed-dim": "#f67ca3",
+                        "surface-dim": "#e6caff",
+                        "secondary": "#7443a8",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#67537c",
+                        "surface-container-low": "#f9ecff",
+                        "inverse-primary": "#a480fe",
+                        "on-secondary-fixed-variant": "#69379c",
+                        "secondary-dim": "#67369b",
+                        "inverse-on-surface": "#ab94c1",
+                        "on-background": "#39264c",
+                        "outline": "#846e99",
+                        "secondary-fixed": "#e4c6ff",
+                        "primary-dim": "#5b35b1",
+                        "on-tertiary-fixed": "#380018",
+                        "primary": "#6842bd",
+                        "on-tertiary-fixed-variant": "#701039",
+                        "on-surface": "#39264c",
+                        "tertiary-fixed": "#ff8eb0",
+                        "on-primary-container": "#2b006e",
+                        "on-error-container": "#510017",
+                        "on-secondary-fixed": "#4a147e",
+                        "surface-variant": "#ebd4ff",
+                        "primary-fixed-dim": "#a17dfb",
+                        "secondary-fixed-dim": "#dab4ff",
+                        "surface-tint": "#6842bd",
+                        "surface": "#fdf3ff",
+                        "on-secondary": "#fbefff",
+                        "primary-container": "#ae8dff",
+                        "tertiary-dim": "#8e2950",
+                        "on-tertiary": "#ffeff1",
+                        "tertiary-container": "#ff8eb0",
+                        "background": "#fdf3ff",
+                        "error": "#b41340",
+                        "on-error": "#ffefef",
+                        "on-primary": "#f8f0ff",
+                        "inverse-surface": "#170529",
+                        "secondary-container": "#e4c6ff",
+                        "outline-variant": "#bca4d2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .bg-primary-gradient { background: linear-gradient(135deg, #6842bd 0%, #ae8dff 100%); }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<aside class="fixed left-0 top-0 h-full flex flex-col py-8 bg-purple-50/80 dark:bg-slate-900/80 backdrop-blur-xl h-screen w-64 border-r-0 shadow-xl shadow-purple-900/5">
+<div class="px-6 mb-10">
+<h1 class="text-xl font-bold tracking-tight text-purple-800 dark:text-purple-300">Elevate Admin</h1>
+<p class="text-xs text-on-surface-variant font-medium">PQR Management System</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center px-6 py-3 space-x-3 text-slate-500 dark:text-slate-400 hover:text-purple-600 dark:hover:text-purple-300 hover:bg-purple-100/50 dark:hover:bg-purple-800/20 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-inter">Overview</span>
+</a>
+<a class="flex items-center px-6 py-3 space-x-3 bg-white dark:bg-purple-900/30 text-purple-700 dark:text-purple-200 font-semibold rounded-l-none rounded-r-full shadow-sm" href="#">
+<span class="material-symbols-outlined">move_to_inbox</span>
+<span class="font-inter">Incoming PQRs</span>
+</a>
+<a class="flex items-center px-6 py-3 space-x-3 text-slate-500 dark:text-slate-400 hover:text-purple-600 dark:hover:text-purple-300 hover:bg-purple-100/50 dark:hover:bg-purple-800/20 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-inter">Contributor Portal</span>
+</a>
+<a class="flex items-center px-6 py-3 space-x-3 text-slate-500 dark:text-slate-400 hover:text-purple-600 dark:hover:text-purple-300 hover:bg-purple-100/50 dark:hover:bg-purple-800/20 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">account_tree</span>
+<span class="font-inter">Department Logic</span>
+</a>
+<a class="flex items-center px-6 py-3 space-x-3 text-slate-500 dark:text-slate-400 hover:text-purple-600 dark:hover:text-purple-300 hover:bg-purple-100/50 dark:hover:bg-purple-800/20 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-inter">User Settings</span>
+</a>
+<a class="flex items-center px-6 py-3 space-x-3 text-slate-500 dark:text-slate-400 hover:text-purple-600 dark:hover:text-purple-300 hover:bg-purple-100/50 dark:hover:bg-purple-800/20 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-inter">Audit Log</span>
+</a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="w-full bg-primary-gradient text-on-primary py-3 rounded-full font-semibold shadow-lg shadow-primary/20 scale-98 active:scale-95 transition-transform">
+                New Support Ticket
+            </button>
+</div>
+</aside>
+<header class="flex justify-between items-center px-12 ml-64 w-[calc(100%-16rem)] bg-white/80 dark:bg-slate-950/80 backdrop-blur-md w-full h-16 border-b-0">
+<div class="flex items-center gap-8">
+<h2 class="text-lg font-black text-purple-700 dark:text-purple-400 font-manrope tracking-tight">PQR Management</h2>
+<nav class="flex gap-6">
+<a class="text-slate-600 dark:text-slate-400 hover:text-purple-500 transition-colors" href="#">Dashboard</a>
+<a class="text-purple-700 dark:text-purple-400 border-b-2 border-purple-600" href="#">Analytics</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-purple-500 transition-colors" href="#">Reports</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative group">
+<input class="bg-surface-container-high border-none rounded-full px-4 py-1.5 text-sm w-64 focus:ring-2 focus:ring-primary/40 focus:bg-surface-container-lowest transition-all" placeholder="Search records..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-1.5 text-on-surface-variant text-sm">search</span>
+</div>
+<span class="material-symbols-outlined text-purple-600 cursor-pointer">notifications</span>
+<span class="material-symbols-outlined text-purple-600 cursor-pointer">help_outline</span>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="professional male avatar portrait with clean studio lighting and soft neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlJ7_xaN6tPPfv0MRNfycXnIjeqgKi9077VgfY91hJ1ZevcDlX_Pz8MCTwjijBPEmD_j_B4-1WtsKIGZtxFcxC64QC3ZQvsMmnqsGg2mff-q29zv3cw92zWhLkFslwfBx3RKlRpcXU8L1b7W9bQZiooknDciNLIwshRbjAi3md_bb84u-B7_bDAwINLy7jM5N_WKa6CnDcjBiuaJwICMWqEXh7k6mO8zHKZAEPtnqziHUo5lgkZF2BmgVz7EoBBo4PpJZ9nMqg83Ho"/>
+</div>
+</div>
+</header>
+<main class="ml-64 p-12 min-h-screen">
+<div class="max-w-4xl mx-auto space-y-12">
+<section class="text-center space-y-2">
+<h2 class="text-4xl font-extrabold text-on-surface tracking-tight">Radicación de PQR</h2>
+<p class="text-on-surface-variant text-lg">Inicie su solicitud ciudadana de manera ágil y profesional.</p>
+</section>
+<div class="bg-surface-container-lowest rounded-xl p-10 shadow-2xl shadow-on-surface/5">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant px-1">Nombre de la entidad</label>
+<div class="relative">
+<select class="w-full bg-surface-container-high border-none rounded-xl py-3 px-4 appearance-none focus:ring-2 focus:ring-primary/40 focus:bg-surface-container-lowest transition-all">
+<option>Seleccione una entidad</option>
+<option>Secretaría de Hacienda</option>
+<option>Ministerio de Educación</option>
+<option>Alcaldía Mayor</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-3 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant px-1">Tipo de trámite</label>
+<div class="relative">
+<select class="w-full bg-surface-container-high border-none rounded-xl py-3 px-4 appearance-none focus:ring-2 focus:ring-primary/40 focus:bg-surface-container-lowest transition-all">
+<option>Seleccione el trámite</option>
+<option>Petición Particular</option>
+<option>Denuncia por Corrupción</option>
+<option>Sugerencia de Mejora</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-3 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="md:col-span-2 space-y-4 pt-4">
+<label class="block text-sm font-semibold text-on-surface-variant px-1">Tipo de caso</label>
+<div class="flex flex-wrap gap-4">
+<label class="flex-1 flex items-center gap-3 p-4 rounded-xl border border-outline-variant/20 hover:bg-surface-container-low transition-colors cursor-pointer group">
+<input class="w-5 h-5 text-primary border-outline focus:ring-primary/40" name="case_type" type="radio"/>
+<span class="font-medium">Solicitud</span>
+</label>
+<label class="flex-1 flex items-center gap-3 p-4 rounded-xl border border-outline-variant/20 hover:bg-surface-container-low transition-colors cursor-pointer group">
+<input class="w-5 h-5 text-primary border-outline focus:ring-primary/40" name="case_type" type="radio"/>
+<span class="font-medium">Falla de sistema</span>
+</label>
+<label class="flex-1 flex items-center gap-3 p-4 rounded-xl border border-outline-variant/20 hover:bg-surface-container-low transition-colors cursor-pointer group">
+<input class="w-5 h-5 text-primary border-outline focus:ring-primary/40" name="case_type" type="radio"/>
+<span class="font-medium">Queja</span>
+</label>
+</div>
+</div>
+<div class="md:col-span-2 space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant px-1">Descripción de los hechos</label>
+<textarea class="w-full bg-surface-container-high border-none rounded-xl py-4 px-4 focus:ring-2 focus:ring-primary/40 focus:bg-surface-container-lowest transition-all resize-none" placeholder="Detalle su situación aquí..." rows="5"></textarea>
+</div>
+<div class="md:col-span-2">
+<div class="border-2 border-dashed border-outline-variant/30 rounded-xl p-8 text-center bg-surface-container-low group hover:border-primary/40 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-2 block">cloud_upload</span>
+<p class="text-on-surface font-semibold">Adjuntar archivos</p>
+<p class="text-on-surface-variant text-sm">Arrastre y suelte sus documentos o haga clic para buscar</p>
+</div>
+</div>
+<div class="md:col-span-2 flex justify-end pt-6">
+<button class="bg-primary-gradient text-on-primary px-10 py-4 rounded-full font-bold text-lg shadow-xl shadow-primary/20 hover:scale-105 active:scale-95 transition-all" type="submit">
+                            Radicar Solicitud
+                        </button>
+</div>
+</form>
+</div>
+<section class="space-y-8 pb-20">
+<div class="flex items-center gap-4">
+<h3 class="text-2xl font-bold text-on-surface">Rastreador de Estado</h3>
+<div class="h-px flex-1 bg-outline-variant/30"></div>
+</div>
+<div class="relative">
+<div class="absolute top-1/2 left-0 w-full h-1 bg-surface-container-highest -translate-y-1/2"></div>
+<div class="absolute top-1/2 left-0 w-[40%] h-1 bg-primary-gradient -translate-y-1/2"></div>
+<div class="relative flex justify-between">
+<div class="flex flex-col items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg shadow-primary/30 z-10">
+<span class="material-symbols-outlined">assignment</span>
+</div>
+<span class="text-sm font-bold text-on-surface">Radicado</span>
+</div>
+<div class="flex flex-col items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg shadow-primary/30 z-10">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">sync</span>
+</div>
+<span class="text-sm font-bold text-on-surface">En proceso</span>
+</div>
+<div class="flex flex-col items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center z-10">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<span class="text-sm font-medium text-on-surface-variant">Escalado</span>
+</div>
+<div class="flex flex-col items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center z-10">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<span class="text-sm font-medium text-on-surface-variant">Resuelto</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<div class="fixed bottom-12 right-12">
+<button class="w-16 h-16 rounded-full bg-primary-gradient text-white flex items-center justify-center shadow-2xl hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">chat</span>
+</button>
+</div>
+</body></html>

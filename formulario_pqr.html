@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PQR Architect - Radicación de PQR</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f9ecff",
+                    "secondary-fixed-dim": "#dab4ff",
+                    "primary-dim": "#5b35b1",
+                    "tertiary-dim": "#8e2950",
+                    "on-primary-fixed": "#000000",
+                    "on-tertiary-container": "#640431",
+                    "surface-variant": "#ebd4ff",
+                    "inverse-on-surface": "#ab94c1",
+                    "outline-variant": "#bca4d2",
+                    "on-secondary-fixed-variant": "#69379c",
+                    "secondary": "#7443a8",
+                    "primary-fixed-dim": "#a17dfb",
+                    "outline": "#846e99",
+                    "background": "#fdf3ff",
+                    "secondary-fixed": "#e4c6ff",
+                    "on-surface-variant": "#67537c",
+                    "surface": "#fdf3ff",
+                    "inverse-surface": "#170529",
+                    "on-primary": "#f8f0ff",
+                    "on-primary-container": "#2b006e",
+                    "tertiary-container": "#ff8eb0",
+                    "error-dim": "#a70138",
+                    "on-tertiary-fixed-variant": "#701039",
+                    "on-surface": "#39264c",
+                    "on-tertiary": "#ffeff1",
+                    "primary": "#6842bd",
+                    "surface-dim": "#e6caff",
+                    "secondary-container": "#e4c6ff",
+                    "tertiary-fixed": "#ff8eb0",
+                    "primary-fixed": "#ae8dff",
+                    "on-secondary-fixed": "#4a147e",
+                    "inverse-primary": "#a480fe",
+                    "on-error": "#ffefef",
+                    "error-container": "#f74b6d",
+                    "surface-container-high": "#efdbff",
+                    "surface-tint": "#6842bd",
+                    "tertiary": "#9d365c",
+                    "on-tertiary-fixed": "#380018",
+                    "tertiary-fixed-dim": "#f67ca3",
+                    "on-error-container": "#510017",
+                    "secondary-dim": "#67369b",
+                    "surface-container": "#f3e2ff",
+                    "surface-container-highest": "#ebd4ff",
+                    "error": "#b41340",
+                    "on-secondary-container": "#5f2d92",
+                    "on-secondary": "#fbefff",
+                    "on-primary-fixed-variant": "#360086",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#ae8dff",
+                    "surface-bright": "#fdf3ff",
+                    "on-background": "#39264c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "xxl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #fdf3ff; color: #39264c; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        input:focus, select:focus, textarea:focus { outline: none; border: none; ring: 0; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fdf3ff]/80 dark:bg-purple-950/80 backdrop-blur-xl shadow-[0_20_40_rgba(57,38,76,0.06)] flex justify-between items-center px-8 py-4 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-purple-700 dark:text-purple-300 text-2xl">grid_view</span>
+<span class="text-2xl font-black text-[#39264c] dark:text-[#fdf3ff] tracking-tight">PQR Architect</span>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#6842bd] dark:text-[#ae8dff] font-bold transition-colors" href="#">Formulario</a>
+<a class="text-[#67537c] dark:text-[#bca4d2] hover:bg-[#f9ecff] dark:hover:bg-purple-900/40 px-3 py-1 rounded-lg transition-colors" href="#">Mis Tickets</a>
+<a class="text-[#67537c] dark:text-[#bca4d2] hover:bg-[#f9ecff] dark:hover:bg-purple-900/40 px-3 py-1 rounded-lg transition-colors" href="#">Ayuda</a>
+</nav>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden border-2 border-primary-container">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="professional headshot of a person in business casual attire with a soft purple studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpW5JQLp6YzqjtNLrPDOtvN-WNoRypTld4GNWbh9AgY04d6J9gWdnMOHbKSVeClVeOpS5GOBJiTWvNVs3jsQtd5T2GlijdGBZ-nUYsmq2A4mCQkLYyROiiKf-auw66NfKO8YQkXaT5Er8a84T-gTCp26CEnj_I8X_vCdV2nC1Qb-44jWT-eIl5EUvneSl7n8AdiIZ_YJ2ujNTyssPYPnCm8PCFYRLR70m5BIxTwbuW8F-_58DLdLeIDZPDmNu_pHGRUKHpRZtgfyLg"/>
+</div>
+</div>
+</header>
+<main class="pt-32 px-4 max-w-5xl mx-auto">
+<div class="mb-12">
+<h1 class="text-4xl font-extrabold text-on-surface tracking-tight mb-2">Radicación de PQR</h1>
+<p class="text-on-surface-variant font-medium">Complete el siguiente formulario para procesar su solicitud ante la entidad correspondiente.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Form Section -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xxl p-8 shadow-[0_20px_40px_rgba(57,38,76,0.04)]">
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Dropdown: Entidad -->
+<div class="space-y-2">
+<label class="text-sm font-semibold text-on-surface-variant px-1">Nombre de la entidad</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-high rounded-xl py-4 px-5 text-on-surface font-medium cursor-pointer border-none focus:bg-surface-container-lowest transition-all">
+<option>Secretaría de Hacienda</option>
+<option>Departamento de Planeación</option>
+<option>Tesorería Municipal</option>
+<option>Gestión Catastral</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-primary pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Dropdown: Tipo de Trámite -->
+<div class="space-y-2">
+<label class="text-sm font-semibold text-on-surface-variant px-1">Tipo de trámite</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-high rounded-xl py-4 px-5 text-on-surface font-medium cursor-pointer border-none focus:bg-surface-container-lowest transition-all">
+<option>Impuesto Predial</option>
+<option>Industria y Comercio</option>
+<option>Valorización</option>
+<option>Multas y Sanciones</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-primary pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Radio Buttons: Tipo de Caso -->
+<div class="space-y-4">
+<label class="text-sm font-semibold text-on-surface-variant px-1">Tipo de caso</label>
+<div class="flex flex-wrap gap-4">
+<label class="flex-1 min-w-[140px] cursor-pointer group">
+<input checked="" class="hidden peer" name="tipo_caso" type="radio" value="solicitud"/>
+<div class="flex items-center justify-center gap-3 p-4 bg-surface-container-high rounded-xl border-2 border-transparent peer-checked:border-primary peer-checked:bg-white transition-all group-hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-primary" data-weight="fill">description</span>
+<span class="font-bold text-on-surface">Solicitud</span>
+</div>
+</label>
+<label class="flex-1 min-w-[140px] cursor-pointer group">
+<input class="hidden peer" name="tipo_caso" type="radio" value="falla"/>
+<div class="flex items-center justify-center gap-3 p-4 bg-surface-container-high rounded-xl border-2 border-transparent peer-checked:border-primary peer-checked:bg-white transition-all group-hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-primary">report_problem</span>
+<span class="font-bold text-on-surface">Falla de sistema</span>
+</div>
+</label>
+<label class="flex-1 min-w-[140px] cursor-pointer group">
+<input class="hidden peer" name="tipo_caso" type="radio" value="queja"/>
+<div class="flex items-center justify-center gap-3 p-4 bg-surface-container-high rounded-xl border-2 border-transparent peer-checked:border-primary peer-checked:bg-white transition-all group-hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-primary">sentiment_very_dissatisfied</span>
+<span class="font-bold text-on-surface">Queja</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Textarea: Descripción -->
+<div class="space-y-2">
+<label class="text-sm font-semibold text-on-surface-variant px-1">Descripción detallada</label>
+<textarea class="w-full bg-surface-container-high rounded-xl py-4 px-5 text-on-surface font-medium border-none focus:bg-surface-container-lowest transition-all placeholder:text-outline" placeholder="Describa brevemente los hechos y el motivo de su radicación..." rows="5"></textarea>
+</div>
+<!-- File Upload -->
+<div class="space-y-2">
+<label class="text-sm font-semibold text-on-surface-variant px-1">Anexos y soportes (Opcional)</label>
+<div class="border-2 border-dashed border-outline-variant/30 rounded-xxl p-8 flex flex-col items-center justify-center bg-surface-container-low/50 hover:bg-surface-container-low transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-4xl text-primary mb-3 group-hover:scale-110 transition-transform">cloud_upload</span>
+<p class="text-on-surface font-bold">Arrastre archivos o haga clic para subir</p>
+<p class="text-xs text-on-surface-variant mt-1">Formatos soportados: PDF, JPG, PNG (Max. 10MB)</p>
+</div>
+</div>
+<button class="w-full bg-gradient-to-br from-[#6842bd] to-[#ae8dff] text-white py-5 rounded-full font-bold text-lg shadow-lg hover:shadow-primary/20 active:scale-[0.98] transition-all flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined">send</span>
+                        Radicar PQR
+                    </button>
+</form>
+</div>
+<!-- Side Info / Quick Help -->
+<div class="lg:col-span-4 space-y-6">
+<div class="bg-primary text-white rounded-xxl p-8 shadow-xl">
+<h3 class="text-xl font-bold mb-4">¿Sabías que?</h3>
+<p class="text-on-primary/80 leading-relaxed mb-6">
+                        El tiempo legal de respuesta para una solicitud es de 15 días hábiles. Si es una queja, puede extenderse según la complejidad.
+                    </p>
+<div class="bg-white/10 rounded-xl p-4 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-fixed">info</span>
+<p class="text-sm font-medium">Tenga a mano su número de identificación para el seguimiento posterior.</p>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xxl p-6">
+<h3 class="text-on-surface font-bold mb-4">Ayuda rápida</h3>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-on-surface-variant text-sm hover:text-primary cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-lg">description</span> Guía de trámites
+                        </li>
+<li class="flex items-center gap-3 text-on-surface-variant text-sm hover:text-primary cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-lg">gavel</span> Marco legal PQR
+                        </li>
+<li class="flex items-center gap-3 text-on-surface-variant text-sm hover:text-primary cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-lg">headset_mic</span> Contacto soporte
+                        </li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Tracker Section -->
+<section class="mt-20">
+<div class="flex items-center gap-3 mb-8">
+<span class="w-12 h-1 bg-primary rounded-full"></span>
+<h2 class="text-2xl font-extrabold text-on-surface">Rastreador de estado del ticket</h2>
+</div>
+<div class="bg-surface-container-lowest rounded-xxl p-10 shadow-[0_20px_40px_rgba(57,38,76,0.04)]">
+<div class="relative">
+<!-- Progress Line -->
+<div class="absolute top-6 left-0 w-full h-1 bg-surface-container-high z-0">
+<div class="h-full bg-primary w-1/3 rounded-full"></div>
+</div>
+<div class="relative z-10 flex justify-between">
+<!-- Step 1: Radicado -->
+<div class="flex flex-col items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined" data-weight="fill">check_circle</span>
+</div>
+<div class="text-center">
+<p class="font-bold text-on-surface">Radicado</p>
+<p class="text-xs text-on-surface-variant">15 May, 2024</p>
+</div>
+</div>
+<!-- Step 2: En proceso -->
+<div class="flex flex-col items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined">pending</span>
+</div>
+<div class="text-center">
+<p class="font-bold text-on-surface">En proceso</p>
+<p class="text-xs text-on-surface-variant">Actualmente aquí</p>
+</div>
+</div>
+<!-- Step 3: Escalado -->
+<div class="flex flex-col items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high text-outline flex items-center justify-center">
+<span class="material-symbols-outlined">account_tree</span>
+</div>
+<div class="text-center">
+<p class="font-bold text-outline">Escalado</p>
+<p class="text-xs text-outline-variant">Pendiente</p>
+</div>
+</div>
+<!-- Step 4: Resuelto -->
+<div class="flex flex-col items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high text-outline flex items-center justify-center">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div class="text-center">
+<p class="font-bold text-outline">Resuelto</p>
+<p class="text-xs text-outline-variant">Finalizado</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center pb-6 pt-3 px-4 md:hidden bg-[#fdf3ff]/80 dark:bg-purple-950/80 backdrop-blur-xl shadow-[0_-10px_30px_rgba(57,38,76,0.04)] z-50 rounded-t-[2rem]">
+<a class="flex flex-col items-center justify-center text-[#67537c] dark:text-purple-300 px-6 py-2 hover:scale-110 transition-transform active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-inter text-[11px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#e4c6ff] dark:bg-purple-800 text-[#5f2d92] dark:text-purple-100 rounded-2xl px-6 py-2 hover:scale-110 transition-transform active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-inter text-[11px] font-medium">New Ticket</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#67537c] dark:text-purple-300 px-6 py-2 hover:scale-110 transition-transform active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-inter text-[11px] font-medium">Profile</span>
+</a>
+</nav>
+</body></html>
